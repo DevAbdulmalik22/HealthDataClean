@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "healthdataclean"
+version = "0.1.0"
+description = "Transparent data-quality checks for healthcare and biomedical research datasets"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "HealthDataClean contributors"}]
+dependencies = ["pandas>=2.0"]
+
+[tool.setuptools.packages.find]
+include = ["healthdataclean*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

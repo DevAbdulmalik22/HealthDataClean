@@ -1,0 +1,6 @@
+record_id,age,sex,site,lab_value
+R001,24,Female,Site_A,1.2
+R002,35,Male,Site_B,0.9
+R003,150,Other,Site_A,
+R003,150,Other,Site_A,
+R004,,Unknown,Site_C,1.1
